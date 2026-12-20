@@ -6,4 +6,4 @@ Bu günlükte okulda ve kendi başıma öğrendiğim yeni konuları kısa notlar
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
-| 20.12.2026 | C++'ta Polimorfizm | cpp/polimorfizm.md |
+| 20.12.2026 | C++'ta Polimorfizm | [cpp/polimorfizm.md](cpp/polimorfizm.md) |
