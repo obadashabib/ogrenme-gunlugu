@@ -27,4 +27,4 @@ k->yazdir(); // Ekrana "Ogrenci" yazar
 
 ## Kaynak
 
-cppreference - virtual function specifier
+[cppreference - virtual function specifier](https://en.cppreference.com/w/cpp/language/virtual)
